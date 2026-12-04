@@ -7,7 +7,8 @@
 
 :root{
   --bg:#0b0807; --stone:#17110f; --stone-2:#211915; --text:#f1e7da; --muted:#b9a896;
-  --ember:#ff7a2f; --ember-2:#ffb347; --gold:#c9a25b; --violet:#7b4fd6; --line:#3a2a22;
+  --ember:#ff7a2f; --ember-2:#ffb347; --gold:#c9a25b; --violet:#7b4fd6; --line:#2c3324;
+  --fel:#8fe03a; --fel-2:#c6f57a; --moss:#a7b98a;
   --display:"Pirata One","Cinzel",Georgia,serif; --head:"Cinzel",Georgia,serif;
   --body:"Alegreya Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
@@ -17,26 +18,27 @@ body{
   margin:0;color:var(--text);font:19px/1.6 var(--body);
   background-color:var(--bg);
   background-image:
-    radial-gradient(1100px 600px at 10% -10%,rgba(255,122,47,.16),transparent 60%),
+    radial-gradient(1100px 600px at 10% -10%,rgba(143,224,58,.13),transparent 60%),
     radial-gradient(900px 700px at 110% 40%,rgba(123,79,214,.14),transparent 60%),
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
   background-attachment:fixed,fixed,scroll;
 }
-a{color:var(--ember-2);text-underline-offset:3px}
-a:hover{color:#ffd28a}
+a{color:var(--fel-2);text-underline-offset:3px}
+a:hover{color:#e2ffb5}
 img{max-width:100%;display:block}
 .wrap{max-width:980px;margin:0 auto;padding:0 16px}
-:focus-visible{outline:2px solid var(--ember-2);outline-offset:3px}
+:focus-visible{outline:2px solid var(--fel);outline-offset:3px}
 
+/* Studio identity = fel green (banner). The game card keeps Lair Lord's orange and violet. */
 /* Header */
 .site-head{position:sticky;top:0;z-index:10;background:linear-gradient(#0b0807ee,#0b0807cc);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 .site-head .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
 .brand{font-family:var(--display);font-size:30px;line-height:1;color:var(--text);text-decoration:none;letter-spacing:.02em;
-  text-shadow:0 0 12px rgba(255,122,47,.55),0 0 2px #000}
+  text-shadow:0 0 12px rgba(143,224,58,.55),0 0 2px #000}
 .brand:hover{color:#fff}
-.brand span{color:var(--ember)}
+.brand span{color:var(--fel)}
 nav a{font-family:var(--head);font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-left:18px}
-nav a:hover{color:var(--ember-2)}
+nav a:hover{color:var(--fel-2)}
 
 /* Hero */
 .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -134,3 +136,23 @@ figcaption{font-size:14px;color:var(--muted);margin-top:8px}
   *,*::before,*::after{animation:none!important;scroll-behavior:auto!important}
   .embers{display:none}
 }
+
+/* Studio banner */
+.banner{position:relative;overflow:hidden;background:#050704;border-bottom:1px solid var(--line)}
+.banner img{width:100%;height:auto;max-height:560px;object-fit:cover;margin:0 auto}
+.banner .embers i{background:var(--fel-2);box-shadow:0 0 8px 2px rgba(143,224,58,.75)}
+.intro{padding:40px 0 8px}
+.intro h1{font-family:var(--head);font-weight:900;font-size:clamp(34px,6vw,62px);line-height:1.04;margin:0 0 14px;
+  text-shadow:0 2px 0 #000,0 0 28px rgba(143,224,58,.35);animation:fel 5s ease-in-out infinite}
+.intro h1 em{font-style:normal;color:var(--fel)}
+.intro p{max-width:640px;margin:0;color:#dfe6d2;font-size:clamp(18px,2.4vw,22px)}
+@keyframes fel{0%,100%{text-shadow:0 2px 0 #000,0 0 24px rgba(143,224,58,.30)}50%{text-shadow:0 2px 0 #000,0 0 34px rgba(160,240,70,.55)}}
+.eyebrow{color:var(--moss)}
+.rule{background:radial-gradient(circle at 50% 50%,var(--fel) 0 3px,transparent 4px),
+  linear-gradient(90deg,transparent,var(--moss) 20%,var(--moss) 46%,transparent 46%,transparent 54%,var(--moss) 54%,var(--moss) 80%,transparent) center/100% 1px no-repeat}
+.raven{background:linear-gradient(135deg,rgba(143,224,58,.10),rgba(123,79,214,.10));box-shadow:0 0 0 1px #2f3a26}
+.btn{color:#0d1405;background:linear-gradient(180deg,#d4ff8f,#7fcf2d);box-shadow:0 0 0 1px #3d6a12,0 8px 24px rgba(143,224,58,.30)}
+.site-foot a:hover{color:var(--fel-2)}
+.doc h1{text-shadow:0 0 22px rgba(143,224,58,.28)}
+.doc th{color:var(--moss)}
+.doc ul li::marker{color:var(--fel)}
