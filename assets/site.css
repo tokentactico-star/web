@@ -156,3 +156,9 @@ figcaption{font-size:14px;color:var(--muted);margin-top:8px}
 .doc h1{text-shadow:0 0 22px rgba(143,224,58,.28)}
 .doc th{color:var(--moss)}
 .doc ul li::marker{color:var(--fel)}
+
+/* Game art gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;box-shadow:0 0 0 1px #3b2a1e,0 10px 26px rgba(0,0,0,.5);transition:transform .2s ease}
+.gallery img:hover{transform:scale(1.03)}
+@media (max-width:760px){.gallery{grid-template-columns:repeat(2,1fr);gap:8px}}
