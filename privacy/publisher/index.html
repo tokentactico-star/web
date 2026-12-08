@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — TokenTactico Publisher · TokenTactico</title>
+<title>Privacy Policy — La Productora and TokenTactico Publisher · TokenTactico</title>
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#0b0807">
 <link rel="stylesheet" href="/assets/site.css">
@@ -16,29 +16,37 @@
 <main class="doc">
 <span class="lang"><a href="#es">Español</a></span>
 
-<h1>Privacy Policy — TokenTactico Publisher</h1>
+<h1>Privacy Policy — La Productora and TokenTactico Publisher</h1>
 <p class="muted">Last updated: 8 December 2026</p>
 
-<p><strong>TokenTactico Publisher</strong> is the internal tool TokenTactico uses to publish its own posts and videos on its own social media accounts. It is not offered to the public. This policy explains what it does with data. For our games, see the <a href="/privacy/">Lair Lord privacy policy</a>.</p>
+<p><strong>La Productora</strong> is the internal production system that the owner of TokenTactico uses to run two of their own YouTube channels: <a href="https://www.youtube.com/@MegaescalaES">Megaescala</a> and TokenTactico. <strong>TokenTactico Publisher</strong> is the part of it that publishes TokenTactico's own posts. Neither tool is offered to the public: the only accounts that authorise them are the owner's own channels. This policy explains what they do with data. For our games, see the <a href="/privacy/">Lair Lord privacy policy</a>.</p>
 
 <h2>1. YouTube API Services</h2>
-<p>TokenTactico Publisher uses YouTube API Services to upload videos to TokenTactico's own YouTube channel. By using it, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>These tools use YouTube API Services. By using them, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-<h2>2. What data it accesses and why</h2>
+<h2>2. What data they access and why</h2>
+<p>Permissions requested from Google, always for the owner's own channels:</p>
 <ul>
-  <li>It asks Google only for permission to <strong>upload videos</strong> (the <code>youtube.upload</code> scope) to the channel that authorised it, which is TokenTactico's own channel.</li>
-  <li>It sends YouTube the video file and the title, description, tags and privacy setting that TokenTactico wrote for that video. It keeps the ID of each uploaded video so it can show us the link.</li>
-  <li>It does not read, collect or store data about viewers, subscribers or any other YouTube users, and it does not access comments, analytics or other channels.</li>
+  <li><code>youtube.upload</code>: upload our own videos.</li>
+  <li><code>youtube.force-ssl</code>: manage our own videos (titles, descriptions, thumbnails, captions, playlists and channel branding), read the comments left on our own videos and post the replies that a person has approved.</li>
+  <li><code>yt-analytics.readonly</code>: read the analytics of our own channels (views, watch time, retention, traffic sources) to learn which videos work.</li>
+</ul>
+<p>To research topics, La Productora also reads <strong>public</strong> YouTube information (titles, channel names, publication dates and view counts of public videos) through the search and video endpoints. It never accesses private data of other channels or users.</p>
+
+<h2>3. How data is stored, used and shared</h2>
+<ul>
+  <li>Everything is stored only on the owner's own computer, in private files that are never published. Authorisation tokens are kept in a private configuration file.</li>
+  <li>Data about our own channels (our videos and their analytics) is kept while the channel uses the tools.</li>
+  <li>Data about other channels and users (public video information and the comments people leave on our videos) is kept for no longer than 30 days, after which it is deleted or refreshed.</li>
+  <li>To help us draft replies, the text of a comment on our own videos may be sent to an AI text service (Google Gemini or Anthropic Claude) under their API terms. A person reads and approves every reply before it is posted. No other YouTube data is shared with anyone.</li>
+  <li>We do not sell YouTube data, use it for advertising, or combine it with data from other sources to identify people.</li>
 </ul>
 
-<h2>3. How it is stored and shared</h2>
-<p>The authorisation token is stored only on TokenTactico's own computer, in a private configuration file that is never published. Upload records stay on that computer. We do not share, sell or transfer this data to anyone, and we do not use it for advertising.</p>
-
 <h2>4. Cookies</h2>
-<p>TokenTactico Publisher has no web interface and places no cookies or similar technologies on any device. This website does not set any cookies of its own.</p>
+<p>These tools have no web interface and place no cookies or similar technologies on any device. This website does not set any cookies of its own.</p>
 
-<h2>5. Revoking access</h2>
-<p>The channel owner can revoke TokenTactico Publisher's access at any time from the <a href="https://security.google.com/settings/security/permissions">Google security settings</a> page. Once access is revoked, we delete the stored token. Stored upload records are deleted within 30 days of a request to <a href="mailto:privacy@tokentactico.com">privacy@tokentactico.com</a>.</p>
+<h2>5. Revoking access and deleting data</h2>
+<p>The channel owner can revoke access at any time from the <a href="https://security.google.com/settings/security/permissions">Google security settings</a> page. Once access is revoked, we delete the stored tokens. Any person can ask us to delete data about them (for example, a comment we stored) by writing to <a href="mailto:privacy@tokentactico.com">privacy@tokentactico.com</a>; we delete it within 7 days.</p>
 
 <h2>6. Contact</h2>
 <p>TokenTactico, Spain. <a href="mailto:privacy@tokentactico.com">privacy@tokentactico.com</a></p>
@@ -49,23 +57,31 @@
 <hr style="border:0;border-top:1px solid var(--line);margin:56px 0 0">
 
 <div id="es" lang="es">
-<h1>Política de privacidad — TokenTactico Publisher</h1>
+<h1>Política de privacidad — La Productora y TokenTactico Publisher</h1>
 <p class="muted">Última actualización: 8 de diciembre de 2026</p>
-<p><strong>TokenTactico Publisher</strong> es la herramienta interna con la que TokenTactico publica sus propios posts y vídeos en sus propias cuentas de redes sociales. No se ofrece al público. Esta política explica qué hace con los datos. Para nuestros juegos, consulta la <a href="/privacy/">política de privacidad de Lair Lord</a>.</p>
+<p><strong>La Productora</strong> es el sistema interno de producción con el que el dueño de TokenTactico lleva dos canales de YouTube propios: <a href="https://www.youtube.com/@MegaescalaES">Megaescala</a> y TokenTactico. <strong>TokenTactico Publisher</strong> es la parte que publica los posts de TokenTactico. Ninguna de las dos herramientas se ofrece al público: solo las autorizan los canales del propio dueño. Esta política explica qué hacen con los datos. Para nuestros juegos, consulta la <a href="/privacy/">política de privacidad de Lair Lord</a>.</p>
 <h2>1. Servicios de la API de YouTube</h2>
-<p>TokenTactico Publisher usa los servicios de la API de YouTube para subir vídeos al propio canal de YouTube de TokenTactico. Al usarlo, aceptas quedar vinculado por las <a href="https://www.youtube.com/t/terms">Condiciones del servicio de YouTube</a>. Cómo trata Google los datos se describe en la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
-<h2>2. A qué datos accede y para qué</h2>
+<p>Estas herramientas usan los servicios de la API de YouTube. Al usarlas, aceptas quedar vinculado por las <a href="https://www.youtube.com/t/terms">Condiciones del servicio de YouTube</a>. Cómo trata Google los datos se describe en la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
+<h2>2. A qué datos acceden y para qué</h2>
+<p>Permisos que se piden a Google, siempre para los canales del propio dueño:</p>
 <ul>
-  <li>Solo pide a Google permiso para <strong>subir vídeos</strong> (el permiso <code>youtube.upload</code>) al canal que lo autorizó, que es el propio canal de TokenTactico.</li>
-  <li>Envía a YouTube el vídeo y el título, la descripción, las etiquetas y la visibilidad que TokenTactico escribió para ese vídeo. Guarda el identificador de cada vídeo subido para enseñarnos el enlace.</li>
-  <li>No lee, recoge ni guarda datos de espectadores, suscriptores ni otros usuarios de YouTube, y no accede a comentarios, estadísticas ni a otros canales.</li>
+  <li><code>youtube.upload</code>: subir nuestros vídeos.</li>
+  <li><code>youtube.force-ssl</code>: gestionar nuestros vídeos (títulos, descripciones, miniaturas, subtítulos, listas e imagen del canal), leer los comentarios de nuestros vídeos y publicar las respuestas que una persona ha aprobado.</li>
+  <li><code>yt-analytics.readonly</code>: leer las estadísticas de nuestros canales (vistas, tiempo de visualización, retención, fuentes de tráfico) para aprender qué vídeos funcionan.</li>
 </ul>
-<h2>3. Cómo se guarda y se comparte</h2>
-<p>La clave de autorización se guarda solo en el ordenador de TokenTactico, en un fichero de configuración privado que nunca se publica. Los registros de subida se quedan en ese ordenador. No compartimos, vendemos ni cedemos estos datos a nadie, y no los usamos para publicidad.</p>
+<p>Para investigar temas, La Productora también lee información <strong>pública</strong> de YouTube (títulos, nombres de canal, fechas y vistas de vídeos públicos) con los servicios de búsqueda y de vídeos. Nunca accede a datos privados de otros canales o usuarios.</p>
+<h2>3. Cómo se guardan, usan y comparten los datos</h2>
+<ul>
+  <li>Todo se guarda solo en el ordenador del dueño, en ficheros privados que nunca se publican. Las claves de autorización están en un fichero de configuración privado.</li>
+  <li>Los datos de nuestros canales (nuestros vídeos y sus estadísticas) se guardan mientras el canal use las herramientas.</li>
+  <li>Los datos de otros canales y usuarios (información pública de vídeos y los comentarios que la gente deja en nuestros vídeos) se guardan como mucho 30 días; después se borran o se actualizan.</li>
+  <li>Para ayudarnos a redactar respuestas, el texto de un comentario de nuestros vídeos puede enviarse a un servicio de texto con IA (Google Gemini o Anthropic Claude) según sus condiciones de API. Una persona lee y aprueba cada respuesta antes de publicarla. Ningún otro dato de YouTube se comparte con nadie.</li>
+  <li>No vendemos datos de YouTube, no los usamos para publicidad ni los cruzamos con otras fuentes para identificar a nadie.</li>
+</ul>
 <h2>4. Cookies</h2>
-<p>TokenTactico Publisher no tiene interfaz web y no instala cookies ni tecnologías parecidas en ningún dispositivo. Esta web tampoco instala cookies propias.</p>
-<h2>5. Retirar el acceso</h2>
-<p>El dueño del canal puede retirar el acceso de TokenTactico Publisher cuando quiera desde la página de <a href="https://security.google.com/settings/security/permissions">ajustes de seguridad de Google</a>. Al retirarlo, borramos la clave guardada. Los registros de subida se borran en un plazo de 30 días si se pide a <a href="mailto:privacy@tokentactico.com">privacy@tokentactico.com</a>.</p>
+<p>Estas herramientas no tienen interfaz web y no instalan cookies ni tecnologías parecidas en ningún dispositivo. Esta web tampoco instala cookies propias.</p>
+<h2>5. Retirar el acceso y borrar datos</h2>
+<p>El dueño del canal puede retirar el acceso cuando quiera desde los <a href="https://security.google.com/settings/security/permissions">ajustes de seguridad de Google</a>. Al retirarlo, borramos las claves guardadas. Cualquier persona puede pedirnos que borremos datos suyos (por ejemplo, un comentario que guardamos) escribiendo a <a href="mailto:privacy@tokentactico.com">privacy@tokentactico.com</a>; lo borramos en 7 días.</p>
 <h2>6. Contacto</h2>
 <p>TokenTactico, España. <a href="mailto:privacy@tokentactico.com">privacy@tokentactico.com</a></p>
 <h2>7. Cambios</h2>
