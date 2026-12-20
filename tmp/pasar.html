@@ -1,7 +1,0 @@
-<!doctype html><meta charset="utf-8"><title>pasar</title><body>cargando...
-<script>
-fetch('dia2_tiktok.mp4').then(r=>r.blob()).then(b=>{
-  (window.opener||parent).postMessage({tt_blob:b,name:'dia2_tiktok.mp4'},'*');
-  document.body.textContent='enviado '+b.size;
-}).catch(e=>document.body.textContent='error '+e);
-</script>
