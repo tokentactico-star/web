@@ -1,4 +1,0 @@
-<!doctype html><meta charset="utf-8"><title>pasar</title><body>pasando…<script>
-const f=new URLSearchParams(location.search).get('f')||'dia2-trasgos.mp4';
-fetch(f).then(r=>r.blob()).then(b=>{window.opener.postMessage({nombre:f,blob:b},'*');document.body.textContent='enviado '+b.size;}).catch(e=>document.body.textContent='error '+e);
-</script></body>
