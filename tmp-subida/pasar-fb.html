@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><title>pasar</title><p id="s">cargando</p>
+<script>
+fetch('dia5.mp4').then(r=>r.blob()).then(b=>{document.getElementById('s').textContent='ok '+b.size; if(window.opener){window.opener.postMessage(b,'https://www.business.facebook.com'.replace('www.business','business'));document.getElementById('s').textContent+=' enviado';}}).catch(e=>document.getElementById('s').textContent='err '+e);
+</script>
