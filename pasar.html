@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>pasar</title><p id="s">cargando</p><script>
+const s=document.getElementById('s'),f=new URLSearchParams(location.search).get('f')==='b'?'b':'a';
+(async()=>{try{const r=await fetch('https://raw.githubusercontent.com/tokentactico-star/web/claude/project-thread-gvxqg1/'+f+'.mp4');if(!r.ok)throw r.status;
+const b=await r.blob();s.textContent='listo '+b.size;if(!window.opener)throw 'sin opener';
+window.opener.postMessage({pasar:f,blob:b},'https://business.facebook.com');s.textContent='enviado '+b.size}catch(e){s.textContent='error '+e}})();
+</script>
