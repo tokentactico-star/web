@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><title>pasar</title><p id="s">cargando</p>
+<script>
+Promise.all([1,2,3,4,5].map(i=>fetch('c'+i+'.jpg').then(r=>r.blob()))).then(bs=>{document.getElementById('s').textContent='ok '+bs.map(b=>b.size).join(','); if(window.opener){window.opener.postMessage(bs,'https://www.instagram.com');document.getElementById('s').textContent+=' enviado';}}).catch(e=>document.getElementById('s').textContent='err '+e);
+</script>
